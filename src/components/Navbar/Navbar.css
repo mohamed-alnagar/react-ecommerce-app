@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Navbar Base ===== */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #232f3e;
+  padding: 10px 20px;
+  color: white;
+  font-family: Arial, sans-serif;
+  position: relative;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+/* ===== Logo ===== */
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+/* ===== Search ===== */
+.navbar-search {
+  display: flex;
+  flex: 1;
+  max-width: 400px;
+  margin: 0 20px;
+}
+
+.navbar-search input {
+  flex: 1;
+  padding: 8px 10px;
+  border: none;
+  outline: none;
+  border-radius: 4px 0 0 4px;
+}
+
+.navbar-search button {
+  padding: 8px 15px;
+  border: none;
+  background-color: #febd69;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ===== Right Section ===== */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* ===== Cart ===== */
+.cart-link {
+  position: relative;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background-color: #f08804;
+  color: black;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+/* ===== Hamburger Button ===== */
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+}
+
+/* ===== Tablet ===== */
+@media (max-width: 992px) {
+  .navbar-search {
+    max-width: 300px;
+    margin: 0 10px;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+  }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .navbar-search,
+  .navbar-right {
+    display: none;
+    width: 100%;
+  }
+
+  .navbar-search.show {
+    display: flex;
+    margin: 10px 0;
+  }
+
+  .navbar-right.show {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding-bottom: 10px;
+  }
+
+  .logo {
+    font-size: 1.4rem;
+  }
+}
