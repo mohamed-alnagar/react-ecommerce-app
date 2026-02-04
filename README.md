@@ -34,3 +34,36 @@ A **fully responsive e-commerce web app** built with **React.js**, featuring pro
 ├─ routes/ # AppRoutes, PrivateRoute
 ├─ App.jsx
 └─ index.jsx
+
+## 📸 Screenshots
+
+### Home Page
+
+![Home Page](./screenshots/home.png)
+
+### Product Details Page
+
+![Product Details](./screenshots/product-details.png)
+
+### Shopping Cart
+
+![Cart Page](./screenshots/cart.png)
+
+### Login Page
+
+![Login Page](./screenshots/login.png)
+
+## 📝 Future Improvements
+
+- Connect login and cart to a real backend with JWT
+- Add Register and Forgot Password pages
+- Integrate Redux for global state management
+- Add payment integration
+- Add user profile page with order history
+- Improve UI/UX with animations and better design
+
+---
+
+## 🏷️ Topics / Tags
+
+`react` `ecommerce` `frontend` `shopping-cart` `authentication` `responsive`
