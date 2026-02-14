@@ -1,10 +1,10 @@
 import { useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
 import "./ProductDetails.css";
-
 function ProductDetails() {
   const { id } = useParams();
   const [product, setProduct] = useState(null);
+
 
   useEffect(() => {
     fetch(`https://fakestoreapi.com/products/${id}`)
@@ -24,7 +24,7 @@ function ProductDetails() {
         <h1>{product.title}</h1>
         <p className="description">{product.description}</p>
         <p className="price">${product.price}</p>
-        <button className="btn">Add to Cart</button>
+        <button className="btn" >Add to Cart</button>
       </div>
     </div>
   );

@@ -1,19 +1,21 @@
 import { BrowserRouter } from "react-router-dom";
+import { useEffect, useState } from "react";
 import AppRoutes from "./routes/AppRoutes";
-import Navbar from "./components/Navbar/Navbar";
-import Footer from "./components/Footer/Footer";
+
 
 function App() {
+    const [products, setProducts] = useState([]);
+
+  useEffect(() => {
+    fetch("https://fakestoreapi.com/products")
+      .then((res) => res.json())
+      .then((data) => setProducts(data));
+  }, []);
+
   return (
-    <BrowserRouter>
-      <Navbar />
-      
-      {/* Wrapper for main content */}
-      <div className="main-content">
-        <AppRoutes />
-      </div>
-      
-      <Footer />
+     <BrowserRouter>
+      {/* مسؤول عن Routes فقط */}
+      <AppRoutes products={products} />
     </BrowserRouter>
   );
 }

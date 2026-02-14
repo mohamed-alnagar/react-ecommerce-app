@@ -24,12 +24,14 @@ function Navbar({ cartItemsCount = 0 }) {
         </Link>
       </div>
 
-      {/* Hamburger */}
       <button className="menu-btn" onClick={() => setMenuOpen(!menuOpen)}>
         ☰
       </button>
 
-      <form className={`navbar-search ${menuOpen ? "show" : ""}`} onSubmit={handleSearch}>
+      <form
+        className={`navbar-search ${menuOpen ? "show" : ""}`}
+        onSubmit={handleSearch}
+      >
         <input
           type="text"
           placeholder="Search products..."
@@ -40,15 +42,19 @@ function Navbar({ cartItemsCount = 0 }) {
       </form>
 
       <div className={`navbar-right ${menuOpen ? "show" : ""}`}>
-        <Link to="/cart" className="cart-link" onClick={() => setMenuOpen(false)}>
+        <Link to="/cart" onClick={() => setMenuOpen(false)}>
           🛒 Cart
           {cartItemsCount > 0 && (
             <span className="cart-count">{cartItemsCount}</span>
           )}
         </Link>
 
-        <Link to="/login" className="login-link" onClick={() => setMenuOpen(false)}>
+        <Link to="/login" onClick={() => setMenuOpen(false)}>
           Login
+        </Link>
+
+        <Link to="/register" onClick={() => setMenuOpen(false)}>
+          Register
         </Link>
       </div>
     </nav>

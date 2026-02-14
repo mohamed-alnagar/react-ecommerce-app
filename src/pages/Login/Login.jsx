@@ -1,6 +1,8 @@
 import { useState } from "react"
 import { useNavigate } from "react-router-dom";
 import "./Login.css"
+import Register from "../Register/Register";  
+import { Link } from "react-router-dom";
 function Login() {
 
 const [email, setEmail] = useState("");
@@ -48,6 +50,10 @@ const [email, setEmail] = useState("");
 
         <button type="submit">Login</button>
       </form>
+      <p className="login-register-link">
+        Don't have an account?{" "}
+        <Link to="/register" className="link" >Register here</Link>
+      </p>
     </div>
   );
 }

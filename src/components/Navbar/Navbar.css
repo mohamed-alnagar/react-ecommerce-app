@@ -13,7 +13,9 @@
   padding: 10px 20px;
   color: white;
   font-family: Arial, sans-serif;
-  position: relative;
+  position: sticky;
+  top:0;
+  z-index: 2;
 }
 
 .navbar a {
